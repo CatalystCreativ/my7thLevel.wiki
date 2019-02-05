@@ -15,6 +15,7 @@
 + index on `session_token, unique: true`
 + index on `email`
 
+## `seventh_level`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
