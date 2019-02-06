@@ -19,10 +19,12 @@
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
+| `phrase`           | string    |                   |
 | `core1`           | text    |                   |    
 | `core2`           | text    |                   |          
 | `core3`           | text    |                   |                              
 | `core4`           | text    |                   |
+| `core5`           | text    |                   |
 | `action1`         | text    |                   |
 | `question1`       | text    |                   |
 | `goal1`           | text    |                   |
